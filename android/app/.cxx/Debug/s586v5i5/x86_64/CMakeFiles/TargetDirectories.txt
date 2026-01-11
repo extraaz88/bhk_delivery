@@ -1,0 +1,2 @@
+C:/projects/user-app/android/app/.cxx/Debug/s586v5i5/x86_64/CMakeFiles/edit_cache.dir
+C:/projects/user-app/android/app/.cxx/Debug/s586v5i5/x86_64/CMakeFiles/rebuild_cache.dir
